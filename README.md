@@ -26,32 +26,33 @@ This project is an offline visual simulation only.
 It does not send SMS messages or place phone calls.
 
 ---
-Built by IZOO.
-
 IZOO SMS
 
 Created by: IZOO
 
-Installation & Run
+Installation Guide
 
-برای نصب و اجرای پروژه در Termux دستورات زیر را وارد کنید:
+Step 1 — Install requirements
 
 pkg install python git -y
+
+Step 2 — Download project
+
 git clone https://github.com/detxfkkvx/Izoo-sms0.git
+
+Step 3 — Enter project folder
+
 cd Izoo-sms0
+
+Step 4 — Run IZOO SMS
+
 python izoo.py
 
-Requirements
+---
 
-- Android
-- Termux
-- Python
-- Git
+Version: 1.2
 
-Version
+Note: SMS is currently an offline simulator. No real SMS messages are sent.
 
-1.2
-
-Note: SMS feature is currently an offline simulator. No real SMS messages are sent.
 0
 
